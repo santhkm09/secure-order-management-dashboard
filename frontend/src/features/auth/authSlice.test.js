@@ -1,0 +1,1 @@
+import {it,expect,beforeEach} from 'vitest';import reducer,{authSucceeded} from './authSlice';beforeEach(()=>localStorage.clear());it('stores login result',()=>{const s=reducer(undefined,authSucceeded({token:'abc',email:'u@e.com',role:'CUSTOMER'}));expect(s.token).toBe('abc')});
